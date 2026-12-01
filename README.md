@@ -1,5 +1,2 @@
-Upcoming changes :
-- [X] ~~Content on "Grand Oral" page~~
-- [X] ~~Content on "CDI" page~~
-- [ ] CSS adapted for all pages
-- [ ] Common CSS for all pages
+# Site web de l'ENT de SFND
+Le site est bientôt fini ! Il reste uniquement le CSS sur orientation.html.

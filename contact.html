@@ -19,21 +19,26 @@
   			<li><a href="orientation.html">Orientation post-bac</a></li>
   			<li><a href="oral.html">Grand oral</a></li>
         <li><a href="cdi.html">CDI</a></li>
-		<li><a href="contact.html">Contact</a></li>
+		<li><a href="contact.html" aria-current="page">Contact</a></li>
   		</ul>
   	</nav>
 <h1 class="titre">Contact</h1>
 <form id="contact-form">
-        <label class="labelform">Nom</label><br>
-        <input type="text" name="name" required class="inputform"><br>
-        <label class="labelform">Email</label><br>
-        <input type="email" name="email" required class="inputform"><br>
-        <label class="labelform">Sujet</label><br>
-        <input type="text" name="title" required class="inputform"><br>
-        <label class="labelform">Message</label><br>
-        <textarea name="message" required class="inputform"></textarea><br>
-        <input type="submit" value="Envoyer" id="sendform">
-    </form>
+  <label class="labelform" for="name">Nom</label>
+  <input type="text" id="name" name="name" required class="inputform" autocomplete="name">
+
+  <label class="labelform" for="email">Email</label>
+  <input type="email" id="email" name="email" required class="inputform" autocomplete="email">
+
+  <label class="labelform" for="title">Sujet</label>
+  <input type="text" id="title" name="title" required class="inputform">
+
+  <label class="labelform" for="message">Message</label>
+  <textarea id="message" name="message" rows="6" required class="inputform"></textarea>
+
+  <input type="submit" value="Envoyer" id="sendform">
+  <p id="form-status" role="status" aria-live="polite"></p>
+</form>
 <script type="text/javascript"
         src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
 </script>
@@ -44,6 +49,6 @@
       });
    })();
 </script>
-<script src="contact.js"></script>
+<script src="contact.js" defer></script>
 </body>
 </html>
