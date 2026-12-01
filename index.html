@@ -6,38 +6,54 @@
   <title>Accueil</title>
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  <script src="https://kit.fontawesome.com/a076d05399.js"></script>
 </head>
 <body>
+  	
+<nav aria-label="Menu" class="menu">
+  <input type="checkbox" id="checkbox1" class="checkbox1" checked>
+  <label for="checkbox1">
+    <div class="button button1">
+      <span class="bar bar1"></span>
+      <span class="bar bar2"></span>
+      <span class="bar bar3"></span>
+    </div>
+  </label>
 
+  <ul class="menu-list active">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="charte.html">Charte d'utilisation</a></li>
+    <li><a href="orientation.html">Orientation post-bac</a></li>
+    <li><a href="oral.html">Grand Oral</a></li>
+    <li><a href="cdi.html">CDI</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
 
-  	<input class="menu-icon" type="checkbox" id="menu-icon" name="menu-icon"/>
-  	<label for="menu-icon"></label>
-  	<nav class="nav"> 		
-  		<ul class="pt-5">
-  			<li><a href="index.html" aria-current="page">Accueil</a></li>
-  			<li><a href="charte.html">Charte d'utilisation</a></li>
-  			<li><a href="orientation.html">Orientation post-bac</a></li>
-  			<li><a href="oral.html">Grand oral</a></li>
-        <li><a href="cdi.html">CDI</a></li>
-        <li><a href="contact.html">Contact</a></li>
-  		</ul>
-  	</nav>
+</nav>
+
 <img id="mainlogo" src="images/logo.png">
-<h1 class="titre">Bienvenue dans l'Espace Numérique de Travail !</h1>
-<h2 id="acces">Avant d'accéder pour la première fois à mon compte, je certifie avoir lu et pris connaissance de la <a id="liencharte" href="charte.html">charte d'utilisation</a> et je m'engage à la respecter.<br>Lors de votre 1ère connexion, vous devez modifier votre mot de passe pour le sécuriser.</h2>
-<h1>Messagerie - Création, stockage et partage de documents - Agenda - ...</h1>
+<h1 id="titreaccueil">Bienvenue dans l'Espace Numérique de Travail !</h1>
+<h1 style="text-align: center;">Messagerie - Création, stockage et partage de documents - Agenda - ...</h1>
+<h2 id="acces">Avant d'accéder pour la première fois à votre compte, vous certifiez avoir lu et pris connaissance de la <a id="liencharte" href="charte.html">charte d'utilisation</a> et vous vous engagez à la respecter.<br>Lors de votre 1ère connexion, vous devez modifier votre mot de passe pour le sécuriser.</h2>
 <div id="parent1">
   <div id="rappelco">
-    <p><b><u>Rappel identifiants :</u></b><br>nom.prenom@ent-sfnd.fr<br>Exemple : pipou.john@ent-sfnd.fr</p>
-    <p><b><u>Première connexion :</u></b><br>Le mot de passe est votre date de naissance au format : 01/01/2000</p>
+    <div class="bloc-rappel">
+      <p class="titrerappelco"><b><u>Rappel identifiants :</u></b></p>
+      <p class="contenu-rappelco"><br>nom.prenom@ent-sfnd.fr<br>Exemple : pipou.john@ent-sfnd.fr</p>
+    </div>
+    <div class="bloc-rappel">
+      <p class="titrerappelco"><b><u>Première connexion :</u></b><br></p>
+      <p class="contenu-rappelco">Le mot de passe est votre date de naissance au format : 01/01/2000</p>
+    </div>
   </div>
   <h2 id="contactlaot">En cas de problème d'accès, contacter : laot.s@ent-sfnd.fr<br>En cas de bug ou problème à signaler sur ce site, contacter : juin.ethan@ent-sfnd.fr</h2>
 </div>
 <br>
 <div id="logotruc">
-  <a href="https://drive.google.com/a/ent-sfnd.fr/" target="_blank"><img src="images/drive.png"></a>
-  <a href="https://mail.google.com/a/ent-sfnd.fr/" target="_blank"><img src="images/mail.png"></a>
-  <a href="https://www.youtube.com/channel/UCHxBDCM61hB7xu9sM1rjnpA/playlists" target="_blank"><img src="images/youtube.png"></a>
+  <a loading="lazy" href="https://drive.google.com/a/ent-sfnd.fr/" target="_blank"><img src="images/drive.png"></a>
+  <a loading="lazy" href="https://mail.google.com/a/ent-sfnd.fr/" target="_blank"><img src="images/mail.png"></a>
+  <a loading="lazy" href="https://www.youtube.com/channel/UCHxBDCM61hB7xu9sM1rjnpA/playlists" target="_blank"><img src="images/youtube.png"></a>
 </div>
+<script src="script.js"></script>
 </body>
 </html>

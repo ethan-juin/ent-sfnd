@@ -8,20 +8,26 @@
   <link rel="icon" type="image/x-icon" href="images/favicon.png">
 </head>
 <body>
+<nav aria-label="Menu" class="menu">
+  <input type="checkbox" id="checkbox1" class="checkbox1" checked>
+  <label for="checkbox1">
+    <div class="button button1">
+      <span class="bar bar1"></span>
+      <span class="bar bar2"></span>
+      <span class="bar bar3"></span>
+    </div>
+  </label>
 
+  <ul class="menu-list active">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="charte.html">Charte d'utilisation</a></li>
+    <li><a href="orientation.html">Orientation post-bac</a></li>
+    <li><a href="oral.html">Grand Oral</a></li>
+    <li><a href="cdi.html">CDI</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
 
-  	<input class="menu-icon" type="checkbox" id="menu-icon" name="menu-icon"/>
-  	<label for="menu-icon"></label>
-  	<nav class="nav"> 		
-  		<ul class="pt-5">
-  			<li><a href="index.html">Accueil</a></li>
-  			<li><a href="charte.html">Charte d'utilisation</a></li>
-  			<li><a href="orientation.html">Orientation post-bac</a></li>
-  			<li><a href="oral.html">Grand oral</a></li>
-        <li><a href="cdi.html">CDI</a></li>
-		<li><a href="contact.html" aria-current="page">Contact</a></li>
-  		</ul>
-  	</nav>
+</nav>
 <h1 class="titre">Contact</h1>
 <form id="contact-form">
   <label class="labelform" for="name">Nom</label>
@@ -50,5 +56,6 @@
    })();
 </script>
 <script src="contact.js" defer></script>
+<script src="script.js"></script>
 </body>
 </html>
