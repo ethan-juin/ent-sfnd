@@ -54,9 +54,8 @@ body {
     align-items: flex-start;
     width: 100%;
     gap: 40px;
-}
-.blocrappel {
-  width: 48%;
+    padding: 0 55px;
+    box-sizing: border-box;
 }
 .contenu-rappelco {
     font-size: 20px;
@@ -174,6 +173,10 @@ body {
     border-radius: 20px;
     border: double #000000;
     box-sizing: border-box;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .lienorientation {
